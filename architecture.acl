@@ -1,0 +1,28 @@
+# Example Architecture Constraint Language file
+# This file declares architectural invariants for the sample project.  
+# Each rule belongs to a category indicated by the comment above it.
+
+## Dependency rules
+# The domain layer must not depend on infrastructure.
+domain has no dependencies
+# Controllers may depend on usecases; usecases may depend on domain.
+controllers depend on usecases
+usecases depend on domain
+usecases depend on infrastructure
+
+## Communication rules
+# All use cases must publish at least one domain event. Domain events must be asynchronous.
+all usecases publish domain events
+domain events are asynchronous
+
+## State rules
+# Only usecases may mutate state (write to the database).
+only usecases mutate state
+
+## Temporal rules
+# Event handlers must be asynchronous.
+event handlers must be async
+
+## Resource rules
+# Limit database queries per request to avoid N+1 query problems.
+max db queries per request = 3

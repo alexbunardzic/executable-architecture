@@ -1,0 +1,17 @@
+{
+  "name": "executable-architecture-example",
+  "version": "1.0.0",
+  "description": "Example project demonstrating constraint‑driven software development with executable architecture constraints and AI‑navigation friendly tests.",
+  "main": "checkArchitecture.js",
+  "scripts": {
+    "test": "node checkArchitecture.js"
+  },
+  "keywords": [
+    "executable architecture",
+    "architecture tests",
+    "AI navigation",
+    "constraint driven development"
+  ],
+  "author": "Community Example",
+  "license": "MIT"
+}
